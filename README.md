@@ -1,6 +1,14 @@
 # StepCapture Landing Page
 
-Landing page for **StepCapture** — a Chrome extension that records browser workflows and turns them into branded, step-by-step client handoff guides exported as PDF, HTML, or Markdown.
+Landing page design for **StepCapture** — a Chrome extension that records browser workflows and turns them into branded, step-by-step client handoff guides exported as PDF, HTML, or Markdown.
+
+## Copyright
+
+Copyright © 2026 **Arkadeb Mondal**. All rights reserved.
+
+This project and its landing page design are proprietary and copyrighted by Arkadeb Mondal. Unauthorized copying, redistribution, or commercial use without explicit permission is prohibited.
+
+Contact: [arkadeb03@gmail.com](mailto:arkadeb03@gmail.com)
 
 ## Features Highlighted
 
